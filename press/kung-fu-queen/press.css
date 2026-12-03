@@ -1,0 +1,14 @@
+.press h1 {font: 500 clamp(2.4rem,6vw,5rem)/1.04 var(--serif); margin:.2em 0}
+.press article {padding-block:clamp(2.5rem,5vw,5rem)}
+.press section {margin:2.6rem 0}
+.press .intro {max-width:44rem;font-size:1.16rem}
+.press h2 {font:500 2rem/1.25 var(--serif);margin:0 0 .6rem}
+.press .shots {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.press figure {margin:0}
+.press figure img,.press video {width:100%;height:auto;display:block}
+.press video {max-width:52rem;background:#172123}
+.press figcaption {padding:.35rem 0}
+.press .stores {display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.3rem 1.2rem;padding-left:1.2rem}
+.press code {font:inherit}
+.press .credit {border-left:3px solid #aa633f;padding-left:1rem;overflow-wrap:anywhere}
+.press .links {gap:.65rem 1.4rem}
