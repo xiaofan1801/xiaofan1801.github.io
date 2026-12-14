@@ -1,0 +1,29 @@
+.kfq-reel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 20.25rem);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  padding: clamp(1rem, 4vw, 3.75rem);
+  margin: 0 0 clamp(3rem, 6vw, 5rem);
+  background: var(--deep);
+  color: var(--paper);
+  scroll-margin-top: 1rem;
+}
+.kfq-intro { max-width: 36rem; }
+.kfq-intro p { font-size: clamp(1rem, 1.6vw, 1.22rem); }
+.kfq-intro .kfq-info { color: var(--muted); font-size: .95rem; margin: 1.4rem 0 .35rem; }
+.kfq-intro a { color: var(--accent); }
+.kfq-reel iframe {
+  display: block;
+  width: min(100%, 20.25rem);
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border: 0;
+  background: #100909;
+  justify-self: center;
+}
+.press .kfq-reel { margin: 1.2rem 0 2rem; }
+.press .kfq-intro h3 { margin: 0; font: 500 clamp(1.6rem,3vw,2.5rem)/1.2 var(--serif); }
+@media (max-width: 680px) {
+  .kfq-reel { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; padding-block: 1.6rem; }
+}
